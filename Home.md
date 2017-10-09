@@ -7,12 +7,13 @@ A list of resources collected through working on the WatPi project.
 - [ZenHub: Integrations with GitHub for Project Management](https://www.zenhub.com/guides/project-management-with-zenhub)
 
 ### Machine Learning
+- [GitHub/ML4A: Machine Learning Guides](http://ml4a.github.io/guides/)
 - [Google Cloud: Face Detection Tutorial](https://cloud.google.com/vision/docs/face-tutorial)
 - [Google Cloud: Machine Learning Using the Python Client Library](https://cloud.google.com/ml-engine/docs/python-guide)
 - [Google AI Experiment: Teachable Machine](https://teachablemachine.withgoogle.com/)
 - [Google AIY: Natural Language Processing Using Google Voice Kit](https://aiyprojects.withgoogle.com/voice/#project-overview)
 - [Instructables: Machine Learning with Raspberry Pi and Deep Belief SDK](http://www.instructables.com/id/Machine-learning-with-Raspberry-Pi/)
-- [ML4A: Machine Learning Guides](http://ml4a.github.io/guides/)
+- [MachineLearningMastery: Applied Machine Learning Step-by-Step Guide](https://machinelearningmastery.com/start-here/)
 - [PythonForEngineers: Machine Learning for Complete Beginners](http://pythonforengineers.com/machine-learning-for-complete-beginners/)
 - [TensorFlow: Neural Network Playground](http://playground.tensorflow.org/)
 
@@ -42,4 +43,4 @@ A list of resources collected through working on the WatPi project.
 
 ### Web Development
 - [CodePen: CSS Video Game Controller](https://codepen.io/Illusion/pen/dopjOx)
-- [Github/dypsilon: List of Frontend Development Bookmarks](https://github.com/dypsilon/frontend-dev-bookmarks)
+- [GitHub/dypsilon: List of Frontend Development Bookmarks](https://github.com/dypsilon/frontend-dev-bookmarks)
