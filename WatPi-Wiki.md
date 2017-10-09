@@ -1,5 +1,3 @@
-# WatPi Wiki
-
 ## Links
 A list of resources collected through working on the WatPi project.
 
