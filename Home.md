@@ -1,1 +1,3 @@
-Welcome to the WatPi wiki!
+# WatPi Wiki
+
+### [Links](../links)
