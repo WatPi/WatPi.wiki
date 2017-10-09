@@ -7,7 +7,9 @@ A list of resources collected through working on the WatPi project.
 - [ZenHub: Integrations with GitHub for Project Management](https://www.zenhub.com/guides/project-management-with-zenhub)
 
 ### Machine Learning
+- [Google Cloud: Face Detection Tutorial](https://cloud.google.com/vision/docs/face-tutorial)
 - [Google Cloud: Machine Learning Using the Python Client Library](https://cloud.google.com/ml-engine/docs/python-guide)
+- [Google AI Experiment: Teachable Machine](https://teachablemachine.withgoogle.com/)
 - [Google AIY: Natural Language Processing Using Google Voice Kit](https://aiyprojects.withgoogle.com/voice/#project-overview)
 - [Instructables: Machine Learning with Raspberry Pi and Deep Belief SDK](http://www.instructables.com/id/Machine-learning-with-Raspberry-Pi/)
 - [ML4A: Machine Learning Guides](http://ml4a.github.io/guides/)
@@ -21,12 +23,17 @@ A list of resources collected through working on the WatPi project.
 - [Adafruit: DC and Stepper Motor Hat for Raspberry Pi](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi.pdf)
 - [Adafruit: Simple Raspberry Pi Robot](https://learn.adafruit.com/simple-raspberry-pi-robot?embeds=allow)
 - [ELinux: Raspberry Pi Cam Web Interface](https://elinux.org/RPi-Cam-Web-Interface)
+- [HackerNoon: Raspberry Pi Home Surveillance Using Python ](https://hackernoon.com/raspberrypi-home-surveillance-with-only-150-lines-of-python-code-2701bd0373c9)
+- [PyImageSearch: Accessing the Raspberry Pi with OpenCV and Python Tutorial](https://www.pyimagesearch.com/2015/03/30/accessing-the-raspberry-pi-camera-with-opencv-and-python/)
 - [RasberryPi: Software Guide](https://www.raspberrypi.org/learning/software-guide/)
+- [RaspberryWebServer: GPIO Guides]( http://raspberrywebserver.com/gpio/)
 - [ReadTheDocs: Picamera for Python Documentation](https://picamera.readthedocs.io/en/release-1.13/)
+- [TutsPlus: Controlling DC Motors Using Python with a Raspberry Pi Tutorial](https://business.tutsplus.com/tutorials/controlling-dc-motors-using-python-with-a-raspberry-pi--cms-20051)
 - [WiPiBot: Personal Robot Platform Using Raspberry Pi](https://courses.cit.cornell.edu/ece5990/ECE5990_Fall15_FinalProjects/Victor_Fei/website/index)
 
-### Sockets
+### WebSockets and Channels
 - [Alfajango: WebSockets & Methods for Real-Time Data Streaming](https://os.alfajango.com/websockets-slides/#/)
+- [Medium: Raspberry Pi and Django Channels](https://medium.com/@johngrant/raspberry-pi-and-django-channels-8d5cddb36226)
 
 ### Test-Driven Development
 - [AaronBoman: How to Write Tests in Python](http://blog.aaronboman.com/programming/testing/2016/03/06/how-to-write-tests-in-python-writing-tests/)
