@@ -1,7 +1,7 @@
 ## Links
 A list of resources collected through working on the WatPi project.
 
-### Agile/Scrum Practices
+### Agile/Scrum Project Managemenet
 - [Trello: Beginner's Guide to Scrum and Agile Project Management](https://blog.trello.com/beginners-guide-scrum-and-agile-project-management)
 - [ZenHub: Agile concepts using GitHub & ZenHub](https://www.zenhub.com/guides/agile-concepts-in-github)
 - [ZenHub: Integrations with GitHub for Project Management](https://www.zenhub.com/guides/project-management-with-zenhub)
