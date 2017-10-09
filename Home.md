@@ -1,5 +1,5 @@
-## Links
-A list of resources collected through working on the WatPi project.
+## Bookmarks
+A list of linked resources collected while working on the WatPi project. When subject matters overlap, links are classified under the most specialized heading.
 
 ### Agile/Scrum Project Managemenet
 - [Trello: Beginner's Guide to Scrum and Agile Project Management](https://blog.trello.com/beginners-guide-scrum-and-agile-project-management)
@@ -19,6 +19,10 @@ A list of resources collected through working on the WatPi project.
 
 ### Misc
 - [DestroyAllSoftware: Wat](https://www.destroyallsoftware.com/talks/wat)
+
+### Python/Django
+- [GitHub/django-allauth: Integrated Applications for Authentication, Registration, and User Management, including 3rd Party Account Authentification](https://github.com/pennersr/django-allauth)
+- [GoogleCloud: Code Samples and Applications for Python](https://cloud.google.com/python/samples)
 
 ### Raspberry Pi
 - [Adafruit: DC and Stepper Motor Hat for Raspberry Pi](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi.pdf)
