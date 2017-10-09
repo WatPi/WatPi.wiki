@@ -6,6 +6,10 @@ A list of linked resources collected while working on the WatPi project. When su
 - [ZenHub: Agile concepts using GitHub & ZenHub](https://www.zenhub.com/guides/agile-concepts-in-github)
 - [ZenHub: Integrations with GitHub for Project Management](https://www.zenhub.com/guides/project-management-with-zenhub)
 
+### Django & Python
+- [GitHub/django-allauth: Integrated Applications for Authentication, Registration, and User Management, including 3rd Party Account Authentification](https://github.com/pennersr/django-allauth)
+- [GoogleCloud: Code Samples and Applications for Python](https://cloud.google.com/python/samples)
+
 ### Machine Learning
 - [GitHub/ML4A: Machine Learning Guides](http://ml4a.github.io/guides/)
 - [Google Cloud: Face Detection Tutorial](https://cloud.google.com/vision/docs/face-tutorial)
@@ -20,10 +24,6 @@ A list of linked resources collected while working on the WatPi project. When su
 ### Misc
 - [DestroyAllSoftware: Wat](https://www.destroyallsoftware.com/talks/wat)
 
-### Python/Django
-- [GitHub/django-allauth: Integrated Applications for Authentication, Registration, and User Management, including 3rd Party Account Authentification](https://github.com/pennersr/django-allauth)
-- [GoogleCloud: Code Samples and Applications for Python](https://cloud.google.com/python/samples)
-
 ### Raspberry Pi
 - [Adafruit: DC and Stepper Motor Hat for Raspberry Pi](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi.pdf)
 - [Adafruit: Simple Raspberry Pi Robot](https://learn.adafruit.com/simple-raspberry-pi-robot?embeds=allow)
@@ -36,10 +36,6 @@ A list of linked resources collected while working on the WatPi project. When su
 - [TutsPlus: Controlling DC Motors Using Python with a Raspberry Pi Tutorial](https://business.tutsplus.com/tutorials/controlling-dc-motors-using-python-with-a-raspberry-pi--cms-20051)
 - [WiPiBot: Personal Robot Platform Using Raspberry Pi](https://courses.cit.cornell.edu/ece5990/ECE5990_Fall15_FinalProjects/Victor_Fei/website/index)
 
-### WebSockets and Channels
-- [Alfajango: WebSockets & Methods for Real-Time Data Streaming](https://os.alfajango.com/websockets-slides/#/)
-- [Medium: Raspberry Pi and Django Channels](https://medium.com/@johngrant/raspberry-pi-and-django-channels-8d5cddb36226)
-
 ### Test-Driven Development
 - [AaronBoman: How to Write Tests in Python](http://blog.aaronboman.com/programming/testing/2016/03/06/how-to-write-tests-in-python-writing-tests/)
 - [ObeyTheTestingGoat: Test-Driven Development with Python, Online Edition](https://www.obeythetestinggoat.com/pages/book.html#toc)
@@ -48,3 +44,8 @@ A list of linked resources collected while working on the WatPi project. When su
 ### Web Development
 - [CodePen: CSS Video Game Controller](https://codepen.io/Illusion/pen/dopjOx)
 - [GitHub/dypsilon: List of Frontend Development Bookmarks](https://github.com/dypsilon/frontend-dev-bookmarks)
+
+### WebSockets & Channels
+- [Alfajango: WebSockets & Methods for Real-Time Data Streaming](https://os.alfajango.com/websockets-slides/#/)
+- [Medium: Raspberry Pi and Django Channels](https://medium.com/@johngrant/raspberry-pi-and-django-channels-8d5cddb36226)
+
