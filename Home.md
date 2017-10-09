@@ -8,6 +8,7 @@ A list of resources collected through working on the WatPi project.
 
 ### Machine Learning
 - [Google Cloud: Machine Learning Using the Python Client Library](https://cloud.google.com/ml-engine/docs/python-guide)
+- [Google AIY: Natural Language Processing Using Google Voice Kit](https://aiyprojects.withgoogle.com/voice/#project-overview)
 - [Instructables: Machine Learning with Raspberry Pi and Deep Belief SDK](http://www.instructables.com/id/Machine-learning-with-Raspberry-Pi/)
 - [ML4A: Machine Learning Guides](http://ml4a.github.io/guides/)
 - [PythonForEngineers: Machine Learning for Complete Beginners](http://pythonforengineers.com/machine-learning-for-complete-beginners/)
