@@ -27,6 +27,7 @@ A list of linked resources collected while working on the WatPi project. When su
 ### Raspberry Pi
 - [Adafruit: DC and Stepper Motor Hat for Raspberry Pi](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi.pdf)
 - [Adafruit: Simple Raspberry Pi Robot](https://learn.adafruit.com/simple-raspberry-pi-robot?embeds=allow)
+- [GitHub/waveform80: Pi Video Streaming](https://github.com/waveform80/pistreaming)
 - [ELinux: Raspberry Pi Cam Web Interface](https://elinux.org/RPi-Cam-Web-Interface)
 - [HackerNoon: Raspberry Pi Home Surveillance Using Python ](https://hackernoon.com/raspberrypi-home-surveillance-with-only-150-lines-of-python-code-2701bd0373c9)
 - [PyImageSearch: Accessing the Raspberry Pi with OpenCV and Python Tutorial](https://www.pyimagesearch.com/2015/03/30/accessing-the-raspberry-pi-camera-with-opencv-and-python/)
@@ -47,5 +48,6 @@ A list of linked resources collected while working on the WatPi project. When su
 
 ### WebSockets & Channels
 - [Alfajango: WebSockets & Methods for Real-Time Data Streaming](https://os.alfajango.com/websockets-slides/#/)
+- [GitHub/patrickfuller: Camp, a Websocket Powered Raspberry Pi Camera Webserver](https://github.com/patrickfuller/camp)
 - [Medium: Raspberry Pi and Django Channels](https://medium.com/@johngrant/raspberry-pi-and-django-channels-8d5cddb36226)
 
