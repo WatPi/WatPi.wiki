@@ -13,6 +13,8 @@
 - Raspberry Pi 3
 - Picamera module
 - Battery pack
+- Servo motors
+- Motor HAT
 
 # Dependencies
 - Python 2.7, as well as the following packages (specific versions can be found in docs/requirements.txt:  
@@ -23,10 +25,11 @@
 &nbsp;- Selenium  
 &nbsp;- Django-channels  
 &nbsp;- Crispy forms  
+- Dataplicity account with Wormhole enabled for remote access
   
 # Instructions
 1. Make a robot
-2. Make it good
+2. Make it better
 
 # Known Issues
 
