@@ -23,12 +23,14 @@ A list of linked resources collected while working on the WatPi project. When su
 
 ### Misc
 - [DestroyAllSoftware: Wat](https://www.destroyallsoftware.com/talks/wat)
+- [FileZigZag: API to Convert .H264 Videos to .MP4](http://www.filezigzag.com/Public/api)
 
 ### Raspberry Pi
 - [Adafruit: DC and Stepper Motor Hat for Raspberry Pi](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi.pdf)
 - [Adafruit: Simple Raspberry Pi Robot](https://learn.adafruit.com/simple-raspberry-pi-robot?embeds=allow)
-- [GitHub/waveform80: Pi Video Streaming](https://github.com/waveform80/pistreaming)
+- [Dataplicity: Make Your Pi Speak](https://docs.dataplicity.com/docs/make-your-pi-speak)
 - [ELinux: Raspberry Pi Cam Web Interface](https://elinux.org/RPi-Cam-Web-Interface)
+- [GitHub/waveform80: Pi Video Streaming](https://github.com/waveform80/pistreaming)
 - [HackerNoon: Raspberry Pi Home Surveillance Using Python ](https://hackernoon.com/raspberrypi-home-surveillance-with-only-150-lines-of-python-code-2701bd0373c9)
 - [PyImageSearch: Accessing the Raspberry Pi with OpenCV and Python Tutorial](https://www.pyimagesearch.com/2015/03/30/accessing-the-raspberry-pi-camera-with-opencv-and-python/)
 - [RasberryPi: Software Guide](https://www.raspberrypi.org/learning/software-guide/)
