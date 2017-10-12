@@ -29,4 +29,4 @@
 
 # Known Issues
 
-# Future ideas
+# Future Ideas
