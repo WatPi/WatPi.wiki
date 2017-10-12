@@ -7,6 +7,7 @@
 - Buttons for user-controlled movement of WatPi
 - Button for user-controlled snapshot taking using WatPi's camera
 - Ability for user to save photo to Google Drive 
+- Integrated with Google Cloud Vision API to annotate images
 
 # Equipment
 - Raspberry Pi 3
