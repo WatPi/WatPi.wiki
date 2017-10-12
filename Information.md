@@ -1,5 +1,7 @@
 # Features
 - Customized user dashboard built using Django
+- Pi hosts dashboard on its own server
+- Remote access via dataplicity
 - Default admin login setup for fresh install
 - Change admin username and password from dashboard
 - Buttons for user-controlled movement of WatPi
@@ -16,10 +18,15 @@
 &nbsp;- Django  
 &nbsp;- RPi.GPIO   
 &nbsp;- Picamera  
-&nbsp;- Requests  
 &nbsp;- Virtualenv  
 &nbsp;- Selenium  
+&nbsp;- Django-channels  
+&nbsp;- Crispy forms  
   
 # Instructions
 1. Make a robot
 2. Make it good
+
+# Known Issues
+
+# Future ideas
